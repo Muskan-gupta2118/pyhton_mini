@@ -6,4 +6,4 @@ try:
 except ZeroDivisionError as exception:
   print(exception)
 else:
-  print("Operation completed")    
+  print("Operation   completed")    
