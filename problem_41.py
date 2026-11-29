@@ -11,7 +11,7 @@ for i in prices:
          total+=i
          print(f"Total prices are {total}")
     except TypeError:
-        print("Not a number")
+        print("Not a  number")
     except ValueError as va:
         print(va)
 print(total)
