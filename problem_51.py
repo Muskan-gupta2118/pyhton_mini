@@ -12,7 +12,7 @@ class Student:
 
 
 # object
-s1 = Student("Muskan", 20)
+s1 = Student("Muskan ", 20)
 
 # public access
 print(s1.name)
