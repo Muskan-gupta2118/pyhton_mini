@@ -9,7 +9,7 @@ class Student:
 
 
 # object create
-s1 = Student("Muskan", 20)
+s1 = Student("Muskan ", 20)
 
 # accessing public members
 print(s1.name)   # directly access
