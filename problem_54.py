@@ -5,7 +5,7 @@ class Parent:
 
 class Child(Parent):
     def display(self):
-        print("This is child")
+        print("This is child ")
 
 c = Child()
 c.show()
