@@ -7,5 +7,5 @@ class Student:
     def display(self):
         print(self.name, self.marks)
 
-s1 = Student("Aman ", 90)
+s1 = Student("Aman", 90)
 s1.display()
