@@ -9,7 +9,7 @@ price_dict={
     'sheet':5
 }
 2.
-price_dict.update({'bottle':70})
+price_dict.update({'bottle ':70})
 print(price_dict.items())
 price_dict.pop('spiral')
 print(price_dict)
