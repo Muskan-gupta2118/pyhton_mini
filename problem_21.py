@@ -14,7 +14,7 @@ while True:
     elif(choice =='q'):
          break;    
     else:
-        print("invalid input! try again ")
+        print("invalid  input! try again ")
         continue
 
 
