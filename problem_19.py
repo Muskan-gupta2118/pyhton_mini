@@ -15,7 +15,7 @@ else:
 print(remain_amount)
 3.#optional
 tax=5
-print(f"Your left amount is :{remain_amount}")
+print(f"Your left  amount is :{remain_amount}")
 print(f"Tax inculding:{tax}%")
 final_amount=remain_amount+(remain_amount*5/100)
 print(f"now you have to pay :{final_amount}")
