@@ -5,7 +5,7 @@ Total_sale=0
 for i in daily_list:
     print("Day :",day_count)
     if (i==-1):
-        print("negative number")
+        print("negative  number")
         break;
     elif(i==0):
         continue;
