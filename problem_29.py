@@ -16,7 +16,7 @@ price_list = []
 
 while True:
     print("\nMenu:")
-    print("1. Add price")
+    print("1. Add price ")
     print("2. Show average price")
     print("3. Show highest price")
     print("q. Quit")
